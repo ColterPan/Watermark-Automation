@@ -19,7 +19,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "jszip": "^3.10.1",
+    "jszip": "^3.10.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
